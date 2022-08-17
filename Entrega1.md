@@ -23,14 +23,14 @@ Se trata de un foro / app social donde artistas / bandas / público en general (
 * Redes sociales
   
   VENTAJAS:
-      * Poseen extensiones con features similares a las nuestras.
-      * Actualmente permiten formar comunidades / grupos especializados en temas como la música.
-      * Los usuarios cuentan con perfiles y pueden modificarlos a su gusto orientándolos a lo que quieran.
+  * Poseen extensiones con features similares a las nuestras.
+  * Actualmente permiten formar comunidades / grupos especializados en temas como la música.
+  * Los usuarios cuentan con perfiles y pueden modificarlos a su gusto orientándolos a lo que quieran.
 
   DESVENTAJAS:
-      * Ofrecemos algo localizado y enfocado a un tema en particular.
-      * Al ser más grandes con un propósito diferente puede perderse la temática o "ambiente".
-      * Sus publicaciones permiten contenido multimedia y muchas veces enfocado a fotos / videos, nosotros queremos enfocarnos y destacar en el audio (motivando a esto).
+  * Ofrecemos algo localizado y enfocado a un tema en particular.
+  * Al ser más grandes con un propósito diferente puede perderse la temática o "ambiente".
+  * Sus publicaciones permiten contenido multimedia y muchas veces enfocado a fotos / videos, nosotros queremos enfocarnos y destacar en el audio (motivando a esto).
 
 
 * Foros de música
