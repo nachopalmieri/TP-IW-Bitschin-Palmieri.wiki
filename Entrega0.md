@@ -15,3 +15,20 @@ Cada usuario podría volverse "Fan" de otro y ver sus fans. También un usuario 
 - Negativo
   - Ya existen Asociaciones dedicadas a la protección de animales, como por ejemplo: ARPA. 
   - **El sitio no fue implementado, por lo tanto no se puede probar ninguna funcionalidad, ni visualizar ningún contenido.**
+
+## [Compra/Venta de libros](https://github.com/JuanBacchetta/IngWeb-Aiassa-Bacchetta-Leonardi)
+- Positivo
+  - Buena idea para implementarla en alguna librería, biblioteca o simplemente para lectores independientes. 
+
+- Negativo
+  - Ya existen muchos sitios en donde se compran y venden libros de manera online/offline. 
+  - **El sitio no fue implementado, por lo tanto no se puede probar ninguna funcionalidad, ni visualizar ningún contenido.**
+
+## [Organizacion de eventos](https://github.com/agustinjacob49/TP_IngWeb_Jacobsen_Pautasso_Oldani)
+- Positivo
+  - Buena idea para organizar eventos, otorgándole facilidad al organizador ya que directamente puede realizar las invitaciones a demás personas, además los propios invitados puedan colaborar en diferentes tareas para llevar a cabo ese evento. 
+  - Muy creativa y se puede implementar en cualquier ámbito que requiera organizar algún evento y distribuir tareas. 
+
+- Negativo
+  - Ya existen muchos sitios que sirven para realizar este tipo de funciones. 
+  - **No pudimos registrarnos en la página, por lo tanto no se puede probar ninguna funcionalidad, solamente visualizar la pagina principal. **
