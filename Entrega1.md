@@ -36,65 +36,65 @@ Se trata de un foro / app social donde artistas / bandas / público en general (
 * Foros de música
 
   VENTAJAS:
-      * Pensamos que la forma de generar el contenido dentro de un hilo facilita la agrupación del mismo y puede ser más fácil seguirlo que en un sistema por comentarios.
-      * Pueden contener contenido interesante para algunos de nuestros usuarios y que quieran seguir accediéndolo.
-      * Ya utilizados y establecidos.
+  * Pensamos que la forma de generar el contenido dentro de un hilo facilita la agrupación del mismo y puede ser más fácil seguirlo que en un sistema por comentarios.
+  * Pueden contener contenido interesante para algunos de nuestros usuarios y que quieran seguir accediéndolo.
+  * Ya utilizados y establecidos.
 
   DESVENTAJAS:
-      * Queremos ofrecer algo más dinámico, enfocado al contenido en si y no tan basado en hilos como en estos sitios.
-      * Encontrar el contenido puede complicarse, muchas veces está entre conversaciones y entre texto.
-      * El contenido generado puede contener discusiones más genéricas o sobre conocimiento de música en general, no solo sobre artistas.
+  * Queremos ofrecer algo más dinámico, enfocado al contenido en si y no tan basado en hilos como en estos sitios.
+  * Encontrar el contenido puede complicarse, muchas veces está entre conversaciones y entre texto.
+  * El contenido generado puede contener discusiones más genéricas o sobre conocimiento de música en general, no solo sobre artistas.
 
 
 * Sitios de noticias especializados en música
 
   VENTAJAS:
-      * Dedicados específicamente a notificar novedades.
-      * Tienen profesionales / especialistas ya dedicados.
-      * Ya integrados con redes sociales y siendo utilizados para compartir / enterarse de cosas específicas como eventos.
+  * Dedicados específicamente a notificar novedades.
+  * Tienen profesionales / especialistas ya dedicados.
+  * Ya integrados con redes sociales y siendo utilizados para compartir / enterarse de cosas específicas como eventos.
 
   DESVENTAJAS:
-      * No siempre brindan información de "primera mano" o precisa.
-      * Contenido directamente regulado, lo genera y mantiene los administradores del sitio.
-      * No pueden abarcar o dar a conocer a todos los artistas / talentos. En nuestro caso son los mismos quienes intentan darse a conocer.
+  * No siempre brindan información de "primera mano" o precisa.
+  * Contenido directamente regulado, lo genera y mantiene los administradores del sitio.
+  * No pueden abarcar o dar a conocer a todos los artistas / talentos. En nuestro caso son los mismos quienes intentan darse a conocer.
 
 ### Alternativas Offline:
 
 * Diarios y Revistas locales
   
   VENTAJAS:
-      * Algunas revistas pueden ser coleccionables siendo aún deseadas.
-      * De fácil acceso a público ya acostumbrado a estos medios.
-      * Especializados en notificar novedades.
+  * Algunas revistas pueden ser coleccionables siendo aún deseadas.
+  * De fácil acceso a público ya acostumbrado a estos medios.
+  * Especializados en notificar novedades.
 
   DESVENTAJAS:
-      * Están dejando de ser utilizados.
-      * La información normalmente tarda en llegar a los consumidores de la misma.
-      * Más complicado encontrar / filtrar la información.
+  * Están dejando de ser utilizados.
+  * La información normalmente tarda en llegar a los consumidores de la misma.
+  * Más complicado encontrar / filtrar la información.
 
 * Secretaría de Cultura:
   
   VENTAJAS:
-      * Se encargan de mover por su parte el escenario local y organizar eventos.
-      * Asesoramiento directo y en persona.
-      * Pueden conocer lugares o artistas que no utilicen plataformas online.
+  * Se encargan de mover por su parte el escenario local y organizar eventos.
+  * Asesoramiento directo y en persona.
+  * Pueden conocer lugares o artistas que no utilicen plataformas online.
 
   DESVENTAJAS:
-      * Se necesita concurrir al lugar físico.
-      * No solo se encargan de lo relacionado a la música.
-      * Los usuarios no pueden generar contenido o feedback tan directo.
+  * Se necesita concurrir al lugar físico.
+  * No solo se encargan de lo relacionado a la música.
+  * Los usuarios no pueden generar contenido o feedback tan directo.
 
 * Espacios culturales / públicos específicos:
   
   VENTAJAS:
-      * Muchos artistas concurren a estos espacios para ellos mismos ir promoviéndose.
-      * Contacto / feedback directo y en persona.
-      * De concurrencia común / constante.
+  * Muchos artistas concurren a estos espacios para ellos mismos ir promoviéndose.
+  * Contacto / feedback directo y en persona.
+  * De concurrencia común / constante.
 
   DESVENTAJAS:
-      * Se necesita notificar / publicitar por otros medios para conseguir aumentar la concurrencia.
-      * Presencial, muchos dependen del clima al no ser cerrados.
-      * Inseguros (los artistas están directamente expuestos en persona).
+  * Se necesita notificar / publicitar por otros medios para conseguir aumentar la concurrencia.
+  * Presencial, muchos dependen del clima al no ser cerrados.
+  * Inseguros (los artistas están directamente expuestos en persona).
 
 
 ## Identificación de usuarios
