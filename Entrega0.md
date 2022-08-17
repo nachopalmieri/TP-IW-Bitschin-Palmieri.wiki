@@ -69,4 +69,14 @@ Cada usuario podría volverse "Fan" de otro y ver sus fans. También un usuario 
 - Negativo
   - Faltan algunas funcionalidades básicas como el botón para redirigirse a la pagina principal. 
 
+## Ranking de los proyectos:
+1. [Trabajos finales UCSE](https://github.com/ezebts/tp_ing_web_grupo_7)
+2. [Canjes](https://github.com/maximainero/we_repo2021)
+3. [Organizacion de eventos](https://github.com/agustinjacob49/TP_IngWeb_Jacobsen_Pautasso_Oldani)
+4. [Turnos online](https://github.com/franco-fornasero/tp_ing_web_grupo_6/)
+5. [Huellas a casa](https://github.com/FlorenciaGiay/TP_IngWeb_Cassina_Giay_Knoll)
+6. [Rafaela Colabora](https://github.com/MauroCominotti/TP_Grupo4_IngWeb)
+7. [Compra/Venta de libros](https://github.com/JuanBacchetta/IngWeb-Aiassa-Bacchetta-Leonardi)
+
+
 
