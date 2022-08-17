@@ -31,4 +31,40 @@ Cada usuario podría volverse "Fan" de otro y ver sus fans. También un usuario 
 
 - Negativo
   - Ya existen muchos sitios que sirven para realizar este tipo de funciones. 
-  - **No pudimos registrarnos en la página, por lo tanto no se puede probar ninguna funcionalidad, solamente visualizar la pagina principal. **
+  - **No pudimos registrarnos en la página, por lo tanto no se puede probar ninguna funcionalidad, solamente visualizar la pagina principal.**
+
+## [Rafaela Colabora](https://github.com/MauroCominotti/TP_Grupo4_IngWeb)
+
+- Positivo
+  - Muy buena idea y finalidad del sitio.
+  - Hay poca competencia, sobre todo online. 
+
+- Negativo
+  - **El sitio no fue implementado, por lo tanto no se puede probar ninguna funcionalidad, ni visualizar ningún contenido.**
+
+## [Canjes](https://github.com/maximainero/we_repo2021)
+
+- Positivo
+  - Hay poca competencia, conocemos grupos de Facebook en los que se pueden realizar canjes de productos, pero fuera de eso no hay sitios web. 
+
+- Negativo
+  - **No podemos ingresar al link, por lo tanto no se puede probar ninguna funcionalidad, ni visualizar ningún contenido.**
+
+## [Turnos online](https://github.com/franco-fornasero/tp_ing_web_grupo_6/)
+
+- Positivo
+  - El sitio es útil para solicitar turnos a un profesional adecuado, fácil de solicitar el turno, evitando sacar turno por teléfono o en el centro de atención. 
+
+- Negativo
+  - Existen sitios en donde se pueden realizar turnos de manera online. 
+
+## [Trabajos finales UCSE](https://github.com/ezebts/tp_ing_web_grupo_7)
+- Positivo
+  - Buena idea ya que al día de la fecha no existe un sitio en los que se pueda visualizar trabajos finales de UCSE.
+  - La página sigue funcionando, incluso el registro/login. 
+  - Pudimos probar algunas funcionalidades de la misma y comprobamos que es fácil de utilizar. 
+
+- Negativo
+  - Faltan algunas funcionalidades básicas como el botón para redirigirse a la pagina principal. 
+
+
