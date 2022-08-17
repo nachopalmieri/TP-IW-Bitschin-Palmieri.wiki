@@ -1,2 +1,2 @@
 # ENTREGAS:
-* [Entrega 1](/Entrega1)
+* [Entrega 1](/wiki/Entrega1)
