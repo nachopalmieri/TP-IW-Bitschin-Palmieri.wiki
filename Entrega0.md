@@ -2,6 +2,8 @@
 * Ezequiel Bitschin
 * Ignacio Palmieri
 
+[Repositorio de la cátedra](https://github.com/ucseiw-team/catedra/wiki)
+
 # Idea:
 Comunidad web orientada a la música enfocada en el nicho local, con posibilidad de ampliarse en un futuro. Se basa en un foro o app social donde artistas/bandas/público en general puedan encontrarse y enterarse de novedades, todo pensado en torno a la música / intercambio de audio.
 Cada usuario podría generar publicaciones al estilo de "historias" y recibir feedback como comentarios, pero intentando enfocarlas sólo al audio. 
