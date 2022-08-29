@@ -103,20 +103,24 @@ Se trata de un foro / app social donde artistas / bandas / público en general (
 
 * Usuario Anónimo: Personas no-registradas que sólo ingresan para visualizar contenido de interés y luego marcharse.
 * Usuario Estándar: Personas registradas con un perfil / cuenta y que dispone de todas las funcionalidades principales del sitio, con interés en generar contenido y recibir feedback.
+* Usuario Administrador: Personas que se encargan de administrar el sitio, revisando las publicaciones realizadas por los usuarios, incluyendo los comentarios de las mismas. 
 
 
 ### Perfiles de usuarios
 
-* Julián Bitschin, de 23 años, está iniciando en la música y busca compartir con sus amigos sus avances y recibir feedback para mejorar, por lo cual se registra en el sitio y completa su perfil. Luego, publica un nuevo audio, entre las opciones de la publicación selecciona la de compartir a través de link, finalmente envía el mismo a sus amigos usando otros medios. Más tarde, analiza el feedback de su primer "Hit".
+* Julián Bitschin, de 23 años, está iniciando en la música y busca compartir con sus amigos sus avances y recibir feedback para mejorar, por lo cual se registra en el sitio y completa su perfil. Luego, publica un nuevo audio, entre las opciones de la publicación selecciona la de compartir a través de link, finalmente envía el mismo a sus amigos usando otros medios. Más tarde, analiza el feedback de su primer "Hit". Tiene un conocimiento técnico avanzado, decide acceder al sitio desde su computadora de escritorio. 
 
-* Laura Dalmau, de 30 años, quiere ver más contenido relacionado a uno de sus artistas locales favoritos, por lo cual, ingresa al sitio para ver si encuentra algo relacionado, utiliza el buscador para este fin y encuentra una cuenta que le interesa, accede a su perfil para luego escuchar las publicaciones más recientes, como le pareció interesante, decide registrarse para comentar las mismas.
+* Laura Dalmau, de 30 años, quiere ver más contenido relacionado a uno de sus artistas locales favoritos, por lo cual, ingresa al sitio para ver si encuentra algo relacionado, utiliza el buscador para este fin y encuentra una cuenta que le interesa, accede a su perfil para luego escuchar las publicaciones más recientes, como le pareció interesante, decide registrarse para comentar las mismas. Tiene un conocimiento técnico en computación básico, decide acceder al sitio desde su celular. 
 
-* Gabriel Quiroz, de 17 años disfruta de enviarse audios con sus amigos. Un día, decide probar buscando una forma diferente de hacerlo y encuentra el sitio, le parece curioso y decide registrarse para probarlo. Luego, crea su primer publicación y utiliza la función de compartir para hacer llegar la misma a más personas.
+* Gabriel Quiroz, de 17 años disfruta de enviarse audios con sus amigos. Un día, decide probar buscando una forma diferente de hacerlo y encuentra el sitio, le parece curioso y decide registrarse para probarlo. Luego, crea su primer publicación y utiliza la función de compartir para hacer llegar la misma a más personas. Tiene un conocimiento técnico aceptable, decide acceder al sitio desde su celular y a veces desde su computadora. 
 
 ## Escenarios de Uso
+
 
 * Publicar un "Hit": Un usuario desea publicar un audio para luego compartirlo con sus conocidos y recibir feedback, para ello se registra si todavía no lo está, luego, utiliza la acción "Nuevo Hit" que encuentra justo en la sección principal de su feed y el mismo muestra la pantalla de creación solicitando al usuario permisos para utilizar el micrófono. La creación le permite grabar un audio y completar otros campos para "embellecer" o agregar algo de información a la publicación, cuando finaliza, confirma el mismo con la acción "publicar". El sitio lo dirige a su feed dónde saldrá su publicación, entre las opciones de la misma, selecciona compartir a través de link y luego envía el mismo a sus amigos. Más tarde se dirige a su perfil para ver el detalle de su publicación, en el mismo puede hacer scroll hacia abajo para consultar comentarios o feedback en general.
 
 * Dar feedback a un "Hit": A un usuario le gusta una publicación y quiere dejar un comentario, por lo que ingresa al detalle de la misma y escribe el comentario en el input correspondiente y finaliza con la acción "comentar" (si no está registrado el sitio lo dirige al registro y al completarlo vuelve a dirigirlo dónde había quedado), luego visualiza su comentario publicado en el detalle del "Hit".
 
 * Volverse "Fan" de un usuario: A un usuario le gusta mucho el contenido publicado por otro, por lo cual quiere ver en su feed el contenido nuevo que publique, por lo que accede al perfil que le interesa a través de un link en el detalle de una publicación o bien, utilizando el buscador. Una vez en el perfil deseado, utiliza la acción "hacerme fan" y es redirigido a su feed el cual ahora lista las novedades publicadas por el perfil que le interesaba.
+
+*
