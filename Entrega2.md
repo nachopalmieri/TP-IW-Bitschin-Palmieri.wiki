@@ -1,5 +1,5 @@
 # Aplicación en Heroku
-Link: [TuneUP!](https://tuneup-social.herokuapp.com/) 
+Link: [TuneUP!](http://tuneupsocial.herokuapp.com/) 
 
 # Diagrama flujo de estados de usuarios
 ![Diagrama sin título drawio](https://user-images.githubusercontent.com/69483073/186004075-1b5d9b37-7286-4e16-a818-c1f60020af65.png)
