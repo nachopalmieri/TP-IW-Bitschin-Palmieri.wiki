@@ -102,7 +102,7 @@ Se trata de un foro / app social donde artistas / bandas / público en general (
 ### Clases de Usuario
 
 * Usuario Anónimo: Personas no-registradas que sólo ingresan para visualizar contenido de interés y luego marcharse.
-* Usuario Estándar: Personas registradas con un perfil / cuenta y que dispone de todas las funcionalidades principales del sitio, con interés en generar contenido y recibir feedback.
+* Usuario Estándar: Personas registradas con un perfil / cuenta y que dispone de todas las funcionalidades principales del sitio, con interés en consumir o generar contenido y recibir feedback.
 * Usuario Administrador: Personas que se encargan de administrar el sitio, revisando las publicaciones realizadas por los usuarios, incluyendo los comentarios de las mismas. 
 
 
