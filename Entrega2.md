@@ -5,5 +5,5 @@ Link: [TuneUP!](http://tuneupsocial.herokuapp.com/)
 ![Diagrama sin título drawio](https://user-images.githubusercontent.com/69483073/186004075-1b5d9b37-7286-4e16-a818-c1f60020af65.png)
 
 # Diagrama Flujo de páginas de registración y activación de usuarios.
-![Diagrama sin título drawio (1)](https://user-images.githubusercontent.com/69483073/186004202-7e5c8ec9-0f7a-4bf9-9d7f-30a589c63104.png)
+![Diagrama sin título drawio](https://user-images.githubusercontent.com/69483073/188470261-32dbad6c-13c3-4a7a-8a8a-19ec47b0e145.png)
 
